@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Markdown Table Downloader",
+  "version": "2.2",
+  "description": "Adds download buttons to every table for HTML or Markdown format.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
